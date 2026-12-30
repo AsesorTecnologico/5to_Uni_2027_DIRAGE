@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="es-PE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>5.º UNI · Material de estudio 2027</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header><div class="wrap row">
+<div class="brand"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 7Q10 5 16 10Q22 5 29 7V25Q22 23 16 28Q10 23 3 25ZM16 10V28"/></svg>5.º UNI</div>
+<nav><a href="#actualizaciones">Actualizaciones</a><button data-info="Ayuda">Ayuda</button></nav>
+</div></header>
+<main class="wrap">
+<section class="hero">
+<img class="campus" src="banner.webp" alt="Fachada de la Universidad Nacional de Ingeniería">
+<div class="intro"><b>EDICIÓN 2027</b><h1>Material de estudio</h1>
+<p>Matemáticas y Ciencias</p></div>
+</section>
+<section aria-label="Seleccionar tomo" id="volumes"></section>
+<div class="row heading"><h2 id="label" aria-live="polite"></h2><div class="views"><button id="grid" aria-label="Vista de tarjetas" title="Tarjetas" aria-pressed="true"><svg viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg></button><button id="list" aria-label="Vista de lista" title="Lista" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M3 5h1m4 0h13M3 12h1m4 0h13M3 19h1m4 0h13"/></svg></button></div></div>
+<section id="courses" aria-labelledby="label"></section>
+<section id="actualizaciones">
+<div class="row"><h2>Actualizaciones</h2><a href="https://drive.google.com/drive/folders/1bt6BRPtEhyszC3lqudKVnvPWuFAdmG1h" target="_blank" rel="noopener">Abrir en Google Drive ↗</a></div>
+<iframe loading="lazy" title="Carpeta de actualizaciones" src="https://drive.google.com/embeddedfolderview?id=1bt6BRPtEhyszC3lqudKVnvPWuFAdmG1h#grid"></iframe>
+</section>
+</main>
+<footer class="wrap row"><span>© 2027 Carlos Alfredo Fajardo Lukis</span><nav><button data-info="Contacto">Contacto</button><button data-info="Acerca">Acerca</button><button data-info="Ayuda">Ayuda</button><button data-info="Términos">Términos</button></nav></footer>
+<dialog aria-labelledby="title"><div class="row"><h2 id="title"></h2><button autofocus aria-label="Cerrar" id="close">×</button></div><div id="content"></div></dialog>
+<script src="script.js"></script>
+</body></html>
